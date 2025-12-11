@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SGBVA Passageiro</string>
+
+    <!-- Home Screen -->
+    <string name="home_title">SGBVA</string>
+    <string name="home_subtitle">Sistema de Gestão de Bilhetes de Voo</string>
+    <string name="btn_search_flights">Pesquisar Voos</string>
+    <string name="btn_checkin">Check-in</string>
+
+    <!-- Search Flights -->
+    <string name="search_title">Pesquisar Voos</string>
+    <string name="label_origem">Origem</string>
+    <string name="label_destino">Destino</string>
+    <string name="label_data_ida">Data de Ida</string>
+    <string name="label_num_passageiros">Número de Passageiros</string>
+    <string name="btn_search">Pesquisar</string>
+    <string name="hint_origem">Ex: Lisboa</string>
+    <string name="hint_destino">Ex: Porto</string>
+    <string name="hint_num_passageiros">Ex: 2</string>
+
+    <!-- Flight Results -->
+    <string name="results_title">Resultados da Pesquisa</string>
+    <string name="no_flights_found">Não foram encontrados voos para os critérios indicados.</string>
+    <string name="flight_code">Voo: %s</string>
+    <string name="flight_price">Preço Total: %.2f €</string>
+    <string name="flight_departure">Partida: %s</string>
+    <string name="flight_arrival">Chegada: %s</string>
+
+    <!-- Check-in -->
+    <string name="checkin_title">Check-in Online</string>
+    <string name="label_num_reserva">Número da Reserva</string>
+    <string name="label_identificacao">Identificação</string>
+    <string name="btn_start_checkin">Iniciar Check-in</string>
+    <string name="hint_num_reserva">Ex: RES001</string>
+    <string name="hint_identificacao">Ex: 123456789</string>
+
+    <!-- Seat Selection -->
+    <string name="seat_selection_title">Selecionar Lugar</string>
+    <string name="flight_info">Voo %s: %s → %s</string>
+    <string name="departure_time">Partida: %s</string>
+    <string name="available_seats">Lugares Disponíveis</string>
+    <string name="seat_info">Lugar %s - %s</string>
+    <string name="btn_confirm_seat">Confirmar Lugar</string>
+
+    <!-- Boarding Pass -->
+    <string name="boarding_pass_title">Cartão de Embarque</string>
+    <string name="boarding_pass_subtitle">Guarde este cartão para o embarque</string>
+    <string name="label_flight">Voo</string>
+    <string name="label_route">Rota</string>
+    <string name="label_departure_time">Hora de Partida</string>
+    <string name="label_seat">Lugar</string>
+    <string name="label_boarding_group">Grupo de Embarque</string>
+    <string name="label_gate_close">Fecho do Portão</string>
+    <string name="route_format">%s → %s</string>
+    <string name="btn_finish">Concluir</string>
+
+    <!-- Errors -->
+    <string name="error_empty_field">Este campo é obrigatório</string>
+    <string name="error_invalid_passengers">Número de passageiros inválido</string>
+    <string name="error_network">Erro de rede. Verifique a sua ligação.</string>
+    <string name="error_server">Erro do servidor. Tente novamente mais tarde.</string>
+    <string name="error_checkin_unavailable">Check-in indisponível para este voo.</string>
+    <string name="error_flight_cancelled">Voo cancelado. Não é possível realizar check-in.</string>
+    <string name="error_reservation_not_found">Reserva não encontrada. Verifique os dados introduzidos.</string>
+    <string name="loading">A carregar…</string>
+
+    <!-- Common -->
+    <string name="btn_back">Voltar</string>
+    <string name="select_date">Selecionar Data</string>
+</resources>
